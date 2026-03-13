@@ -1,6 +1,6 @@
-build/app: main.c chunk.c memory.c debug.c value.c
+build/app: *.c
 	mkdir -p build
-	cc -std=c99 -Wall -Wextra -o build/app main.c chunk.c memory.c debug.c value.c
+	cc -std=c99 -Wall -Wextra -MMD -MP -o build/app *.c
 
 run: build/app
 	./build/app
